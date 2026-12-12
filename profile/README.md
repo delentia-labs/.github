@@ -42,7 +42,9 @@
 
 Delentia develops an experimental, open-source, self-hosted AI agent runtime centred on the user's intent. Its design draws on **FDIA** and **RCT-7** to structure work, govern actions through implemented policies and signed approvals, and preserve evidence for review. The runtime contains its own agent loop, tools, memory, skills, scheduling and subagents. You choose the model and you run the installation.
 
-**Current scope:** public code and scripted mechanism demos, installable on your own computer (`pip install delentia-os`, or a Windows installer; release 2.4.1), with supervised use on the creator's machine. Evaluation with capable models, comparative ablations and outside reproduction are still ahead. A scripted demo replaces the language model with a fixed program; it shows a mechanism, not a model's ability. Nothing here is a running public service.
+**One gate in both directions.** The rules that judge what your own agent wants to do also judge what arrives from outside: a web page or file it reads, a webhook, a chat message, a person or program calling the API, or another AI calling your tools. Every way in is listed with its evidence: [Both directions](https://delentia.com/en/both-directions).
+
+**Current scope:** public code and scripted mechanism demos, installable on your own computer (`pip install delentia-os`, or a Windows installer; [the latest release](https://github.com/delentia-labs/Delentia-OS/releases/latest)), with supervised use on the creator's machine. Evaluation with capable models, comparative ablations and outside reproduction are still ahead. A scripted demo replaces the language model with a fixed program; it shows a mechanism, not a model's ability. Nothing here is a running public service.
 
 ### Start here
 
@@ -80,7 +82,9 @@ Earlier repositories, whitepapers and posts record the project's development his
 
 Delentia พัฒนา AI agent runtime แบบโอเพนซอร์สและ self-hosted ในเชิงทดลอง โดยยึดเจตนาของผู้ใช้เป็นศูนย์กลาง การออกแบบอาศัย **FDIA** และ **RCT-7** เพื่อจัดโครงงาน กำกับการกระทำด้วยนโยบายและลายเซ็นอนุมัติที่ใช้งานจริง และเก็บหลักฐานไว้ตรวจย้อนหลัง ภายใน runtime มีวงจร agent เครื่องมือ ความจำ ทักษะ การจัดตารางงาน และเอเจนต์ย่อยของตัวเอง ผู้ใช้เลือกโมเดลและดูแลการติดตั้งเอง
 
-**ขอบเขตปัจจุบัน:** มีโค้ดสาธารณะและเดโมกลไกแบบสคริปต์ ติดตั้งลงเครื่องของคุณเองได้ (`pip install delentia-os` หรือตัวติดตั้ง Windows รุ่น 2.4.1) กับการใช้งานภายใต้การดูแลบนเครื่องของผู้สร้าง การประเมินกับโมเดลที่เก่ง การเปรียบเทียบเชิงทดลอง และการทำซ้ำโดยคนนอก ยังเป็นงานถัดไป เดโมแบบสคริปต์ใช้โปรแกรมกำหนดพฤติกรรมแทนโมเดลภาษา จึงแสดงกลไก ไม่ได้แสดงความสามารถของโมเดล และตอนนี้ยังไม่มีบริการสาธารณะที่เปิดให้ใช้
+**ประตูเดียว ทั้งสองทิศทาง** กฎชุดเดียวกันที่ตัดสินสิ่งที่ agent ของคุณอยากทำ ก็ตัดสินสิ่งที่มาจากภายนอกด้วย เช่น หน้าเว็บหรือไฟล์ที่ agent อ่าน webhook ข้อความในแชต คนหรือโปรแกรมที่เรียก API หรือ AI ตัวอื่นที่เรียกเครื่องมือของคุณ ทุกช่องทางเข้าพร้อมหลักฐานอยู่ที่หน้า [ทั้งสองทิศทาง](https://delentia.com/th/both-directions)
+
+**ขอบเขตปัจจุบัน:** มีโค้ดสาธารณะและเดโมกลไกแบบสคริปต์ ติดตั้งลงเครื่องของคุณเองได้ (`pip install delentia-os` หรือตัวติดตั้ง Windows [รุ่นล่าสุด](https://github.com/delentia-labs/Delentia-OS/releases/latest)) กับการใช้งานภายใต้การดูแลบนเครื่องของผู้สร้าง การประเมินกับโมเดลที่เก่ง การเปรียบเทียบเชิงทดลอง และการทำซ้ำโดยคนนอก ยังเป็นงานถัดไป เดโมแบบสคริปต์ใช้โปรแกรมกำหนดพฤติกรรมแทนโมเดลภาษา จึงแสดงกลไก ไม่ได้แสดงความสามารถของโมเดล และตอนนี้ยังไม่มีบริการสาธารณะที่เปิดให้ใช้
 
 ### เริ่มที่นี่
 
